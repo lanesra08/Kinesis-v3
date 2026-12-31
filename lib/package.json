@@ -9,8 +9,8 @@
   "files": ["dist", "index.d.ts", "README.md", "LICENSE"],
   "sideEffects": false,
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/elitegradesocial/Kinesis-v2.git", "directory": "lib" },
-  "homepage": "https://elitegradesocial.github.io/Kinesis-v2/",
+  "repository": { "type": "git", "url": "git+https://github.com/lanesra08/Kinesis-v3.git", "directory": "lib" },
+"homepage": "https://lanesra08.github.io/Kinesis-v3/",
   "keywords": ["mediapipe", "pose-estimation", "biomechanics", "joint-angles", "motion-capture", "sports", "kinematics"],
   "engines": { "node": ">=20" },
   "dependencies": { "three": "^0.170.0" }
