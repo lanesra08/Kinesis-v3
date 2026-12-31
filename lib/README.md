@@ -34,7 +34,7 @@ It works on a finished clip, not frame by frame, because it uses what happens be
 ## Accuracy
 
 These are estimates from one camera. In simulated tests, joint angles are about ±6° from the side and ±11° from other
-views, and real footage can be worse. See the [full table](https://github.com/elitegradesocial/Kinesis-v2#how-accurate-is-it).
+views, and real footage can be worse. See the [full table](https://github.com/lanesra08/Kinesis-v3#how-accurate-is-it).
 Not for diagnosis or predicting injury.
 
 ## Licence
