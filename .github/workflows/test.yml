@@ -1,21 +1,41 @@
-name: Tests
+name: Kinesis V3 Tests
+
 on:
-  push:
-    branches: [main]
   pull_request:
+  push:
+    branches:
+      - main
+      - v3-development
+
 permissions:
   contents: read
+
 jobs:
   test:
+    name: Test and Build
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
-      - run: npm test
-      - run: npm run setup:tracking
-      - run: npm run build
-      - run: npm run build:lib
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run tests
+        run: npm test
+
+      - name: Set up tracking model
+        run: npm run setup:tracking
+
+      - name: Build application
+        run: npm run build
+
+      - name: Build library
+        run: npm run build:lib
