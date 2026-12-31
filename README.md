@@ -14,8 +14,8 @@ Kinesis is for coaches, students and anyone curious about how people move, witho
 You need [Node.js](https://nodejs.org) 22 or newer.
 
 ```bash
-git clone https://github.com/elitegradesocial/Kinesis-v2.git
-cd Kinesis-v2
+git clone https://github.com/lanesra08/Kinesis-v3.git
+cd Kinesis-v3
 npm install
 npm run setup:tracking   # once: fetches Google's pose model (about 9 MB)
 npm run dev              # then open http://localhost:5188
@@ -68,7 +68,7 @@ run.measurements.kneeBend.left; // degrees, one value per frame
 
 ## Tried it?
 
-[Tell me what worked and what didn't](https://github.com/elitegradesocial/Kinesis-v2/issues/new/choose). Reports from real training sessions decide what gets fixed next.
+[Tell me what worked and what didn't](https://github.com/lanesra08/Kinesis-v3/issues/new/choose). Reports from real training sessions decide what gets fixed next.
 
 ## Privacy
 

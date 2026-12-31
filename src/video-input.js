@@ -4,7 +4,7 @@
  * can be tested with Node's built-in test runner.
  */
 
-const ALLOWED_MODELS = new Set(['lite', 'full', 'heavy']);
+const ALLOWED_MODELS = new Set(['full']);
 
 function requireNumber(value, name, min, max) {
   if (!Number.isFinite(value) || value < min || value > max) {
@@ -32,7 +32,7 @@ export function validateTrackingOptions(file, options = {}) {
 
   requireNumber(fps, 'Frame rate', 10, 120);
   if (!ALLOWED_MODELS.has(model)) {
-    throw new RangeError('Pose model must be lite, full or heavy.');
+    throw new RangeError('Pose model must be full.');
   }
   requireNumber(height, 'Athlete height (metres)', 0.5, 2.6);
   requireNumber(start, 'Start time', 0, Number.MAX_SAFE_INTEGER);

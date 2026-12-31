@@ -61,6 +61,8 @@ test('rejects invalid frame rates, models, athlete heights and camera fields of 
   assert.throws(() => validateTrackingOptions(validFile, { fps: 0 }), /Frame rate/i);
   assert.throws(() => validateTrackingOptions(validFile, { fps: 240 }), /Frame rate/i);
   assert.throws(() => validateTrackingOptions(validFile, { model: 'unknown' }), /Pose model/i);
+  assert.throws(() => validateTrackingOptions(validFile, { model: 'lite' }), /Pose model/i);
+assert.throws(() => validateTrackingOptions(validFile, { model: 'heavy' }), /Pose model/i);
   assert.throws(() => validateTrackingOptions(validFile, { height: 0.2 }), /Athlete height/i);
   assert.throws(() => validateTrackingOptions(validFile, { hfov: 180 }), /field of view/i);
 });
